@@ -49,6 +49,7 @@ build/
 .env.*
 docker-compose.override.yml
 docker-compose.local.yml
+docker-compose.yml
 Dockerfile*
 node_modules/
 coverage/
@@ -85,5 +86,8 @@ nbdist/
 /.springBeans
 /.sts4-cache
 /.apt_generated
+.mvn/
+mvnw
+mvnw.cmd
 /.mvn/wrapper/maven-wrapper.jar
 HELP.md
