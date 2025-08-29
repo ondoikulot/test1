@@ -49,6 +49,7 @@ build/
 .env.*
 docker-compose.override.yml
 docker-compose.local.yml
+docker-compose.dev.yml
 docker-compose.yml
 Dockerfile*
 node_modules/

@@ -1,10 +1,12 @@
 package com.example.auth.entity;
 
 import jakarta.persistence.*;
+import lombok.Data;
 
+@Data
 @Entity
 @Table(name = "auth_users")
-public class AuthUser {
+public class AuthEntity {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
@@ -26,6 +28,8 @@ public class AuthUser {
 
     @Column(name = "last_login_datetime")
     private java.time.LocalDateTime lastLoginDateTime;
+
+    public AuthEntity() {}
 
     // Getters and setters
     public Long getId() { return id; }
